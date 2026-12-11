@@ -1,10 +1,12 @@
 # Kevin Arthur
 
-**Product Designer & Design Engineer**
+**Full-Stack Software Developer**
 
-I design and build software for complex workflows, from local-first creative tools to AI-assisted developer interfaces.
+I design and build software end to end, from local-first desktop apps and web products to AI-assisted developer tools. I work across the interface, the application logic, and the data and deployment layers behind them.
 
-My work connects product decisions, interaction design, and implementation. I care about clear system feedback, accessible controls, and how an interface behaves beyond the ideal path.
+I care about clear system feedback, accessible controls, and how software behaves beyond the ideal path.
+
+Vancouver, Canada · Open to remote roles.
 
 [Portfolio](https://www.kevinarthur.design) · [Case studies](https://www.kevinarthur.design/case-studies) · [LinkedIn](https://www.linkedin.com/in/kevinoarthur/)
 
@@ -12,7 +14,7 @@ My work connects product decisions, interaction design, and implementation. I ca
 
 ### Varve — local-first design software
 
-**Creator, product designer & developer**
+**Creator & Software Developer**
 
 I build and maintain Varve, a local-first desktop design application for vector graphics, page layout, typography, and creative document workflows.
 
@@ -22,13 +24,11 @@ My work spans the editing interface, document interactions, a TypeScript fronten
 
 [Repository](https://github.com/varvedesign/varve) · [Product & downloads](https://varve.studio) · [Design & implementation case study](https://www.kevinarthur.design/case-studies/varve)
 
-### Scent Cousin: privacy-first fragrance companion
+### Scent Cousin — privacy-first fragrance companion
 
-**Designer & developer**
+**Creator & Software Developer**
 
-I designed and built Scent Cousin, a web app that helps people keep track of the fragrances they own, find similar scents for less, plan what to wear, and choose gifts. There are no accounts and no tracking; everything stays on the person's own device.
-
-*Launching December 10, 2026*
+I designed and built Scent Cousin, a web app that helps people keep track of the fragrances they own, find similar scents for less, plan what to wear, and choose gifts. There are no accounts and no tracking; the personal wardrobe stays on the person's own device.
 
 [Product](https://scentcousin.com)
 
@@ -46,18 +46,24 @@ The upstream OpenCode team provides the agent runtime. This client is not affili
 
 [Repository](https://github.com/K-Arthur/opencode-harness) · [Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=koarthur.opencode-harness)
 
-## How I work
+### hutch — local-first AI assistant platform
 
-**Design:** Product and interaction design, interface systems, prototyping, accessibility, and complex application workflows.
+**Creator & Software Developer**
 
-**Build:** TypeScript, JavaScript, React, HTML/CSS, Rust, and Tauri.
+I build hutch, a local-first AI assistant platform for running named AI bots on your own Linux machine, with approval gates, spending caps, and reviewable run transcripts.
 
-**Validate & ship:** Workflow testing, Playwright, Vitest, documentation, and GitHub Actions.
+*Development preview · MIT-licensed*
+
+[Repository](https://github.com/K-Arthur/hutch)
+
+## Stack
+
+TypeScript, React, Next.js, Python, Angular, Rust, PostgreSQL, Tauri, Astro, and Cloudflare Workers.
+
+**Testing & delivery:** Playwright, Vitest, GitHub Actions.
 
 ## Opportunities
 
-I'm interested in product design, design engineering, and frontend roles where I can connect interface craft with working software. I'm based in Vancouver, prefer remote work, and am open to hybrid roles here.
+I'm interested in full-stack software developer, software engineer, and frontend roles.
 
-I'm available for project work now, and for full-time roles from January 2027.
-
-For a relevant role or a focused product-interface project, [connect on LinkedIn](https://www.linkedin.com/in/kevinoarthur/) or explore my [portfolio](https://www.kevinarthur.design).
+For a relevant role, [connect on LinkedIn](https://www.linkedin.com/in/kevinoarthur/) or explore my [portfolio](https://www.kevinarthur.design).
